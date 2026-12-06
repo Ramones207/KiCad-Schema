@@ -1,0 +1,20 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "cb390e02-9656-4bff-98b1-1f12812249d2")
+	(paper "A4")
+	(title_block
+		(title "E smog detection")
+		(date "2026-11-18")
+		(rev "1.0")
+		(company "HU")
+	)
+	(lib_symbols)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
